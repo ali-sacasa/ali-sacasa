@@ -1,27 +1,33 @@
 ### Sebastián Alí Sacasa Céspedes
 
-**Mathematics: pure, applied, and mathematical physics** · Universidad de Costa Rica
+**Noncommutative algebraic topology · Operator algebras · Mathematical physics** — Universidad de Costa Rica
 
-I work where geometry and analysis meet computation. On the theory side, my focus is the geometric and microlocal analysis of dissipative and non-equilibrium PDEs. On the computational side, I build structure-preserving methods (symplectic, variational, topological) that turn that mathematics into algorithms.
-
-In industry, the same toolkit becomes scientific machine learning, quantitative risk models, and data products that report how uncertain they are.
+I study spaces through their algebras of observables. Von Neumann and C\*-algebras, subfactors and their indices, braids and the invariants they carry: places where topology becomes algebra, and quantum physics turns out to be the natural language for both. On the applied side, I turn the same structures into algorithms and quantitative models.
 
 ---
+
+#### Research interests
+
+- **Core.** Noncommutative algebraic topology and operator algebras: von Neumann and C\*-algebras, subfactor indices and the Jones polynomial, quantum braids, dissipative quantum semigroups, J-unitary representations.
+- **Applications.** Algebraic quantum field theory and QFT in curved spacetime; open quantum systems and out-of-equilibrium thermodynamics; de Sitter space and cosmology.
+- **Supporting methods.** Differential topology; numerical analysis and scientific computing.
 
 #### Mathematics
 
 | Project | What it is about |
 |---|---|
-| [**Dissipative HNN × Hamiltonian Monte Carlo**](https://github.com/ali-sacasa/Dissipative-HNN-Hamiltonian-Monte-Carlo) | Identifiability theorems for dissipative Hamiltonian systems, canonical point transformations that turn dissipation into a metric, and learned generators for exact MCMC. |
-| [**Twistors I: Complex Differential Geometry**](https://github.com/ali-sacasa/Twistors-I-Complex-Differential-Geometry) | CP¹ incidence geometry, a minimal Penrose transform, Dolbeault cohomology, and microlocal lifting of singularities. |
-| [**SSH topological phase transition**](https://github.com/ali-sacasa/SSH-Topological-Phase-Transition-Periodic-Coulomb) | Winding number as an element of π₁(ℂ\*), Berry and Zak phases, bulk–boundary correspondence under an Ewald-periodised Coulomb correction. |
-| [**Quantum Ising model**](https://github.com/ali-sacasa/Modelo-de-Ising) | Holomorphic projection onto coherent-state subspaces of CP¹ and Chebyshev propagation. Model-order reduction for a 2ᴺ-dimensional space. |
+| [**Twistors I: Complex Differential Geometry**](https://github.com/ali-sacasa/Twistors-I-Complex-Differential-Geometry) | Computational laboratory for twistor theory: CP¹ incidence geometry, a minimal Penrose transform, Dolbeault cohomology. |
+| [**SSH topological phase transition**](https://github.com/ali-sacasa/SSH-Topological-Phase-Transition-Periodic-Coulomb) | The winding number in π₁(ℂ\*), the simplest instance of an index pairing, and bulk–boundary correspondence under an Ewald-periodised Coulomb correction. |
+| [**Dissipative HNN × Hamiltonian Monte Carlo**](https://github.com/ali-sacasa/Dissipative-HNN-Hamiltonian-Monte-Carlo) | Dissipative dynamics, identifiability up to gauge, and canonical transformations that turn dissipation into a metric. Learned generators for exact MCMC. |
+| [**Quantum Ising model**](https://github.com/ali-sacasa/Modelo-de-Ising) | Coherent states on CP¹, holomorphic projection and Chebyshev propagation in a 2ᴺ-dimensional Hilbert space. |
+| [**Determinants**](https://github.com/ali-sacasa/Determinante) | From the Levi-Civita symbol to the Fuglede–Kadison determinant of a finite von Neumann algebra. |
+| [**Gaussian quadrature**](https://github.com/ali-sacasa/Cuadratura-Gaussiana) | Gauss rules as spectral theory: the nodes are the eigenvalues of a Jacobi operator (Golub–Welsch). |
 
 #### Applications & industry
 
 | Project | Value |
 |---|---|
-| [**CV Atlas**](https://github.com/ali-sacasa/cv-atlas) · [live](https://ali-sacasa.github.io/cv-atlas/) | A production document parser built on mathematics rather than an LLM. Persistent homology recovers layout, integer partitions handle bilingual matching, and every field carries a calibrated confidence. Runs entirely in the browser, with no server and no data leaving the device. |
+| [**CV Atlas**](https://github.com/ali-sacasa/cv-atlas) · [live](https://ali-sacasa.github.io/cv-atlas/) | A production document parser built on algebraic topology rather than an LLM. Persistent homology recovers layout, integer partitions handle bilingual matching, and every field carries a calibrated confidence. Runs entirely in the browser, with no server and no data leaving the device. |
 | [**Lagrangian Neural Networks**](https://github.com/ali-sacasa/Lagrangian-Neural-Network) | Scientific ML in JAX that learns a Lagrangian rather than a black-box vector field, so the model respects the structure of the physics. |
 | **Varphi Tech** *(co-founder, private)* | Deep-tech quantitative risk: topological data analysis, QFT-inspired methods, stochastic differential geometry. Sparse reconstruction of the generators of market diffusions for regime detection. |
 | [**Computational & Applied Mathematics**](https://github.com/ali-sacasa/Computational-Applied-Mathematics-and-Physics) | Numerical analysis and HPC: stability and convergence, C++ with OpenMP and MPI, scaling studies. |
