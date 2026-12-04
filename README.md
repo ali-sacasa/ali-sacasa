@@ -12,7 +12,7 @@ I study spaces through their algebras of observables. Von Neumann and C\*-algebr
 - **Applications.** Algebraic quantum field theory and QFT in curved spacetime; open quantum systems and out-of-equilibrium thermodynamics; de Sitter space and cosmology.
 - **Supporting methods.** Differential topology; numerical analysis and scientific computing.
 
-#### Mathematics
+#### Mathematics & Mathematical Physics
 
 | Project | What it is about |
 |---|---|
@@ -34,8 +34,7 @@ I study spaces through their algebras of observables. Von Neumann and C\*-algebr
 
 #### Now
 
-- Research position at **CIMPA, UCR**: iterative substructuring (domain-decomposition) methods for elliptic PDEs.
-- Teaching and research assistant in advanced applied mathematics (differential geometry), UCR.
+- Teaching and research assistant in mathematics and mathematical physics, UCR.
 - Co-founder of **Varphi Tech**.
 
 #### Toolbox
